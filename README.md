@@ -11,6 +11,7 @@ Hello, World!👋 My name is **Junho Noh**
 
 
 ## CTF & Awards
+* 2026년 제12회 디지털 범인을 찾아라 장려상 (2026.10.31)
 * 2025년 제11회 디지털 범인을 찾아라 장려상 (2025.11.10)
 * BelkaCTF#6 10th rank(student 5th rank) (2024.04.05 ~ 2024.04.07) @d2n0s4ur [Writeup](https://blog.d2n0s4ur.dev/belkactf6--writeup)
 
