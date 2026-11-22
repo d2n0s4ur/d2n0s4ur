@@ -2,6 +2,7 @@ Hello, World!👋 My name is **Junho Noh**
 <br/>
 
 ## Who Am I?
+* Working @ **Ministry of National Defense (MND), Republic of Korea** (2026.06 ~ )
 * Master Student of Cyber Security, Digital Forensics @ **Digital Forensic Research Center, Korea University** (2026.01 ~ )
 * Co-Founder & CTO @ **Sterri** ( 2023.01 ~ 2026.01 )
 * Undergraduate Researcher @ **Digital Forensic Research Center** ( 2023.02 ~ 2023.12 )
